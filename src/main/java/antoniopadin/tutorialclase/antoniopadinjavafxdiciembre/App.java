@@ -34,8 +34,11 @@ public class App extends Application {
          //2
          MainLayoutController controladorMenu = loader.getController();
 
+         controladorMenu.setNavigationManager(navigationManager);
+
          //3
          NavigationManager manager = new NavigationManager(layoutPrincipal);
+
 
          //4
          navigationManager.navegarA(ViewType.LOGIN);
