@@ -1,7 +1,10 @@
 package antoniopadin.tutorialclase.antoniopadinjavafxdiciembre.navigation;
 
 public enum ViewType {
-    ;
+
+    BIENVENIDA("bienvenida-view.fxml", "Bienvenida"),
+    LOGIN("login-view.fxml", "Login");
+
     private static final String CARPETAS_VISTAS =
                 "/antoniopadin/tutorialclase/antoniopadinjavafxdiciembre/";
 
