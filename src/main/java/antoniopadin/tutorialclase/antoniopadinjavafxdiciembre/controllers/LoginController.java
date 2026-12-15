@@ -27,16 +27,17 @@ public class LoginController implements NavigationAware {
     private TextField txtNombre;
 
     @FXML
-    private PasswordField txtContraseña;
+    private PasswordField txtPassword;
 
     @FXML
-    private void initialize() {
+    private void inicioSesion() {
         txtNombre.textProperty().addListener(
                 (observableValue, valorAntiguo, valorNuevo) -> {
-                    txtContraseña.textProperty()
+
                 }
         );
     }
+
 
 
 

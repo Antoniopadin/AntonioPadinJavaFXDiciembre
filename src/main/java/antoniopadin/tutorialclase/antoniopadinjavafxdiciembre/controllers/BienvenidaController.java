@@ -21,6 +21,7 @@ public class BienvenidaController implements NavigationAware {
 
     @FXML
     private void saludar() {
+        lblSaludo.setText("Bienvenido, Alumno");
     }
 
 

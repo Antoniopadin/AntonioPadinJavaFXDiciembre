@@ -17,6 +17,7 @@ public class MainLayoutController {
     @FXML
     private void cerrarSesion() {
         navigationManager.navegarA(ViewType.LOGIN);
+
     }
 
 
