@@ -30,7 +30,15 @@ public class LoginController implements NavigationAware {
     private PasswordField txtContraseña;
 
     @FXML
-    private void 
+    private void initialize() {
+        txtNombre.textProperty().addListener(
+                (observableValue, valorAntiguo, valorNuevo) -> {
+                    txtContraseña.textProperty()
+                }
+        );
+    }
+
+
 
 
 

@@ -19,4 +19,6 @@ public class MainLayoutController {
         navigationManager.navegarA(ViewType.LOGIN);
     }
 
+
+
 }
